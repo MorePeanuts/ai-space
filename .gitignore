@@ -1,0 +1,38 @@
+# Python and uv
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests and code quality
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local datasets and experiment outputs
+/data/*
+/artifacts/*
+!/data/README.md
+!/artifacts/README.md
+!/data/.gitkeep
+!/artifacts/.gitkeep
+
+# Rust and native Python extensions
+target/
+*.so
+*.pyd
+
+# Local configuration and macOS
+.env
+.env.*
+!.env.example
+.DS_Store
